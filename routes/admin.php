@@ -11,10 +11,6 @@ use App\Http\Controllers\StatisticsController;
 use App\Http\Controllers\VoucherController;
 use Illuminate\Support\Facades\Route;
 
-Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(function () {
-    Route::get('/thong-ke', [AdminController::class, 'index'])->name('dashboard'); // admin.dashboard
-});
-
 Route::middleware(['auth', 'admin'])->prefix('admin')->controller(CategoryController::class)->name('categories.')->group(function () {
     Route::get('/categories', 'index')->name('index'); // categories.index
     Route::get('/categories/create', 'create')->name('create');

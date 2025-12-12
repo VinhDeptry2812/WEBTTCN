@@ -158,7 +158,7 @@
                                     Đơn hàng
                                 </a>
                                 @if (Auth::user()->role == 'admin')
-                                    <a href="{{ route('admin.dashboard') }}"
+                                    <a href="{{ route('statistics.index') }}"
                                         class="block px-3 py-2 text-sm hover:bg-gray-100">
                                         🏠 Dashboard
                                     </a>
