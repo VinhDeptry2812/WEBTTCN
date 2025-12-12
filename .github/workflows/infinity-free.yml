@@ -1,14 +1,14 @@
-name: Deploy to vinhthanh.kesug.com
+name: Deploy to thanhvinhdeptrai.kesug.com
 
 on:
   workflow_dispatch:
   push:
     branches:
-      - yody
+      - main
 
 jobs:
   deploy:
-    name: Deploy to vinhthanh.kesug.com
+    name: Deploy to thanhvinhdeptrai.kesug.com
     runs-on: ubuntu-latest
 
     steps:
@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v4
 
       # Step 2: Upload code via FTP
-      - name: Deploy to vinhthanh.kesug.com via FTP
+      - name: Deploy to thanhvinhdeptrai.kesug.com via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftpupload.net
