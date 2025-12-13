@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('slug')->unique;
-            $table->string('decription')->nullable();
+            $table->text('decription')->nullable();
             $table->bigInteger('price');
             $table->decimal('discount_price', 10, 2)->nullable()->default(0);
             $table->integer('stock')->default(0);

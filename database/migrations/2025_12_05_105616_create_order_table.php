@@ -23,7 +23,7 @@ return new class extends Migration
             $table->string('discount_amount')->nullable();
             $table->unsignedBigInteger('user_id')->nullable();
             $table->foreign('user_id')->references('id')->on('users')->onDelete('set null');
-            $table->string('decription')->nullable();
+            $table->text('decription')->nullable();
             $table->string('status')->default('pending'); // pending, confirmed, shipping, completed, cancelled
             $table->timestamps();
         });
