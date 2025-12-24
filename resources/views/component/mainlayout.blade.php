@@ -68,8 +68,6 @@
             <div class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl">
                 {{-- LOGO --}}
                 <a href="{{ url('/') }}" class="flex items-center">
-                    <img src="{{ asset('logo/Screenshot_2025-11-23_184019-removebg-preview.png') }}" alt="YODY Logo"
-                        class="h-10 w-auto object-contain">
                     <b class="ml-1">YODY</b>
                 </a>
 

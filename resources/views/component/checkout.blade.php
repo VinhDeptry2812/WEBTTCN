@@ -72,14 +72,14 @@
                         <div class="mb-3">
                             <label class="block text-sm font-medium mb-1">Số điện thoại</label>
                             <input type="text" name="phone" class="w-full border rounded px-3 py-2" required>
-                             @error('phone')
+                            @error('phone')
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
                         </div>
                         <div class="mb-3">
                             <label class="block text-sm font-medium mb-1">Địa chỉ</label>
                             <input name="address" class="w-full border rounded px-3 py-2" rows="3" required></input>
-                             @error('address')
+                            @error('address')
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
                         </div>
@@ -87,6 +87,35 @@
                             <label class="block text-sm font-medium mb-1">Ghi chú (tùy chọn)</label>
                             <textarea name="decription" class="w-full border rounded px-3 py-2" rows="2"></textarea>
                         </div>
+
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium mb-2">Hình thức thanh toán</label>
+
+                            <div class="space-y-2">
+                                {{-- Thanh toán khi nhận hàng --}}
+                                <label class="flex items-center gap-2 border rounded px-3 py-2 cursor-pointer">
+                                    <input type="radio" name="payment_method" value="cod" checked>
+                                    <span>Thanh toán khi nhận hàng (COD)</span>
+                                </label>
+
+                                {{-- Chuyển khoản ngân hàng --}}
+                                <label class="flex items-center gap-2 border rounded px-3 py-2 cursor-pointer">
+                                    <input type="radio" name="payment_method" value="bank_transfer">
+                                    <span>Chuyển khoản ngân hàng</span>
+                                </label>
+
+                                {{-- Ví điện tử --}}
+                                <label class="flex items-center gap-2 border rounded px-3 py-2 cursor-pointer">
+                                    <input type="radio" name="payment_method" value="momo">
+                                    <span>Ví MoMo</span>
+                                </label>
+                            </div>
+
+                            @error('payment_method')
+                                <span class="text-red-500 text-sm">{{ $message }}</span>
+                            @enderror
+                        </div>
+
 
                         <button type="submit"
                             class="mt-4 w-full py-3 rounded-full bg-[#ff9b0d] hover:bg-[#f79400] text-white font-semibold text-sm uppercase tracking-wide">
